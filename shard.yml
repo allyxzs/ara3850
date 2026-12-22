@@ -1,0 +1,10 @@
+name: ara3850
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clear Steps Check — accessibility evaluator for cognitive support with a local checklist and exportable report (ARA 3850, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3850:
+    main: src/main.cr
