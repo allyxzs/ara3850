@@ -1,0 +1,33 @@
+{
+ "n": 3850,
+ "name": "Clear Steps Check",
+ "function": "accessibility evaluator for cognitive support with a local checklist and exportable report",
+ "palette": "#fda4af",
+ "layout": "split",
+ "port": 38500,
+ "defaults": [
+  20.0,
+  14.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  70.0,
+  6.0,
+  90.0,
+  50.0
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"16\" fill=\"#fda4af\"/><circle cx=\"60\" cy=\"20\" r=\"10\" fill=\"#fda4af\" opacity=\".7\"/><circle cx=\"98\" cy=\"82\" r=\"10\" fill=\"#fda4af\" opacity=\".7\"/><circle cx=\"22\" cy=\"82\" r=\"10\" fill=\"#fda4af\" opacity=\".7\"/><path d=\"M60 44 V30 M72 70 L90 78 M48 70 L30 78\" stroke=\"#fda4af\" stroke-width=\"5\"/></svg>"
+}
